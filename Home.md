@@ -1,0 +1,1 @@
+Dedicated to solving Project Euler problems
